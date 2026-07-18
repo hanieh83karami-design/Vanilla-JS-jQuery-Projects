@@ -1,4 +1,4 @@
-# Vanilla-JS-jQuery-Projects
+
 # Vanilla JS & jQuery Web Projects 🚀
 
 Welcome to my portfolio repository! This repository showcases a collection of frontend web projects focusing on core web development concepts, DOM manipulation, and responsive UI design.
