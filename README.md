@@ -7,7 +7,7 @@ Welcome to my portfolio repository! This repository showcases a collection of fr
 
 | Project Name | Description | Key Technologies | How to Run |
 | :--- | :--- | :--- | :--- |
-| [⏳ Online Timer](./online-timer) | A sleek, responsive web-based timer with start, pause, and reset functionalities. | HTML5, Bootstrap 5, jQuery | Run Locally 💻 |
+| [⏳ Online Timer](./index.html) | A sleek, responsive web-based timer with start, pause, and reset functionalities. | HTML5, Bootstrap 5, jQuery | Run Locally 💻 |
 
 ## 🛠️ Key Skills Demonstrated in This Repository
 
